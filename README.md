@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hey, I'm Leviath
 
-<!--
-**leviathofnoesia/leviathofnoesia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I founded [Nov Pax](https://www.novpax.org). We build tools for people who spend most of their day at a screen. Quiet, by design.
 
-Here are some ideas to get you started:
+### Nov Pax
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Sanctuary](https://www.novpax.org)**: a quieter second desktop for Windows. Focus for 20 minutes, look about 20 feet away, breathe for 60 seconds. Works offline without an account.
+- **[Atmospeak](https://github.com/leviathofnoesia/atmospeak)**: local-first voice dictation for Windows. Hold a hotkey, speak, release, paste. Speech recognition runs on your PC.
+
+### Open source
+
+- **[tick](https://github.com/leviathofnoesia/tick)**: CI on your own machine. It checks your last commit in a clean copy and pushes it if it passes. Written in Blood.
+- **[AgentCompiler](https://github.com/leviathofnoesia/AgentCompiler)**: compresses skill and framework docs into AGENTS.md indexes for AI coding agents.
+- **[skills](https://github.com/leviathofnoesia/skills)**: drop-in agent skills for Claude Code, Codex, OpenCode, Cursor and anything else that reads `SKILL.md`.
+- **[Abyss](https://github.com/leviathofnoesia/hermes-abyss-plugin)**: local-first observability for Hermes agents.
+- **[T3 Themes](https://github.com/leviathofnoesia/T3Themes)**: themes for T3 Code, starting with a living pixel-art valley under liquid glass.
