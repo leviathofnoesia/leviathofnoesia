@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://blood-lang.org"><img src="https://img.shields.io/badge/Blood-c1121f?style=for-the-badge" alt="Blood"></a>
   <img src="https://img.shields.io/badge/Rust-8b0018?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
   <img src="https://img.shields.io/badge/TypeScript-2f5596?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/local--first-4b2a7b?style=for-the-badge" alt="local-first">
